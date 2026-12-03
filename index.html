@@ -7,35 +7,52 @@
 
     <title>Smiski</title>
     <link rel="icon" type="image/svg+xml" href="./SVG/head.svg">
-
     <link rel="stylesheet" href="style.css">
-    <script type="importmap">
-    {
-        "imports": {
-            "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js",
-            "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"
-        }
-    }
-    </script>
-    <script type="module" src="script.js"></script>
 
+    <!-- GSAP -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.14.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.14.2/ScrollTrigger.min.js"></script>
+
+    <script type="module" src="script.js"></script>
 </head>
 
-<body  class="mainPage">
+<body class="mainPage">
 
-    <div class="center">
-        <h1 class="splitview">S M I</h1>
-        <img
-            src="./SVG/pearl.svg"
-            alt="Smiski wearing pearls"
-            width="400"
-        >
-        <h1 class="splitview">&nbsp;S K I</h1>
-        <h1 class="whole">S M I S K I</h1>
+   <section class="first">
+    <div class="hero-content">
 
-        <!-- <div id="model-container"></div> -->
+        <div class="center">
+
+            <h1 class="splitview">S M I</h1>
+
+            <img
+                id="smiski"
+                src="./SVG/pearl.svg"
+                alt="Smiski wearing pearls"
+            >
+
+            <h1 class="splitview">&nbsp;S K I</h1>
+
+            <h1 class="whole">S M I S K I</h1>
+
+        </div>
 
     </div>
+
+    </section>
+
+    <section class="secondPage">
+
+        <h1>In 2015, Smiskis were born</h1>
+        <p>They are tiny, mysterious creatures with a love for hiding in the most unexpected places.</p>
+
+    </section>
+     <section class="idk">
+
+        <!-- <h1>They love to hide and</h1> -->
+        <!-- <p>Discover the world of Smiski...</p> -->
+
+    </section>
 
 </body>
 </html>
