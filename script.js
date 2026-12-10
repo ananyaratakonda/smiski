@@ -1,26 +1,41 @@
 
- 
 fetch('./smiskiData.json')
     .then(response => response.json())
     .then(smiskiData => {
 
+        // UPDATE HERO SMISKI
+        const heroSmiski = document.getElementById("smiski");
+
+        const pearl = smiskiData.find(
+            smiski => smiski.name === "Pearl Smiski"
+        );
+
+        if (pearl && heroSmiski) {
+            heroSmiski.src = pearl.svg;
+            heroSmiski.alt = pearl.alt || pearl.name;
+        }
+
+
+        // BUILD GALLERY
         const gallery = document.getElementById('gallery-track');
 
-        smiskiData.filter(smiski => smiski.inGallery === true).forEach(smiski => {
-            const galleryItem = document.createElement('div');
-            galleryItem.classList.add('gallery-item');
+        smiskiData
+            .filter(smiski => smiski.inGallery === true)
+            .forEach(smiski => {
 
-            galleryItem.innerHTML = `
-                <img src="${smiski.svg}" alt="${smiski.name}">
-                <div class="smiski-info">
-                    <h3>${smiski.name}</h3>
-                    <p>${smiski.statement}</p>
-                </div>
-            `;
+                const galleryItem = document.createElement('div');
+                galleryItem.classList.add('gallery-item');
 
-            gallery.appendChild(galleryItem);
+                galleryItem.innerHTML = `
+                    <img src="${smiski.svg}" alt="${smiski.alt || smiski.name}">
+                    <div class="smiski-info">
+                        <h3>${smiski.name}</h3>
+                        <p>${smiski.statement}</p>
+                    </div>
+                `;
 
-        });
+                gallery.appendChild(galleryItem);
+            });
 
     })
     .catch(error => console.error('Error loading Smiski data:', error));

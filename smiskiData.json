@@ -1,63 +1,72 @@
 
 [
     {
-        "name": "Stuck Smiski",
-        "svg": "./SVG/holdingplantSmiski.svg",
-        "statement": "Found: In the gap between things",
-        "inGallery": true
+    "name": "Green Thumb Smiski",
+    "svg": "./SVG/holdingplantSmiski.svg",
+    "statement": "Found: Carrying a cactus.",
+    "alt": "A Smiski holding a cactus.",
+    "inGallery": true
     },
     {
-        "name": "Triple Smiski",
+        "name": "Little Smiski Group Think",
         "svg": "./SVG/tripleSmiski.svg",
-        "statement": "Found: In the gap between things",
-        "inGallery": true 
+        "statement": "Found: SMISKI are deliberating in the meeting.",
+        "alt": "Three Smiskis gathered together as if having a meeting.",
+        "inGallery": true
     },
     {
         "name": "Reading Smiski",
         "svg": "./SVG/readingSmiski.svg",
-        "statement": "Found: In the gap between things",
+        "statement": "Found: Reading a book in a corner.",
+        "alt": "A Smiski sitting and reading a book.",
         "inGallery": true
     },
     {
-        "name": "Teaching Smiski",
+        "name": "Presenting Smiski",
         "svg": "./SVG/teachingSmiski.svg",
-        "statement": "Found: In the gap between things",
+        "statement": "Found: Presenting to the group but he's always nervous.",
+        "alt": "A Smiski nervously presenting to a group.",
         "inGallery": true
     },
     {
-        "name": "Upside Down Smiski",
+        "name": "Handstand Smiski",
         "svg": "./SVG/upsidedownSmiski.svg",
-        "statement": "Found: In the gap between things",
+        "statement": "Found: Around corners of the room",
+        "alt": "A Smiski doing a handstand.",
         "inGallery": true
     },
     {
         "name": "Stuck Smiski",
         "svg": "./SVG/stuckSmiski.svg",
         "statement": "Found: In the gap between things",
+        "alt": "A Smiski stuck in a narrow gap.",
         "inGallery": true
     },
     {
         "name": "Headphone Smiski",
         "svg": "./SVG/headphoneSmiski.svg",
-        "statement": "Found: In the gap between things",
+        "statement": "Found: Resting its chin on a flat edge",
+        "alt": "A Smiski wearing headphones and resting its chin on an edge.",
         "inGallery": true
     },
     {
-        "name": "Sitting Smiski",
+        "name": "Hugging Knees Smiski",
         "svg": "./SVG/sittingSmiski.svg",
-        "statement": "Found: In the gap between things",
+        "statement": "Found: In corners of a room",
+        "alt": "A Smiski sitting while hugging its knees.",
         "inGallery": true
     },
     {
-        "name": "Yelling Smiski",
+        "name": "Cheering Smiski",
         "svg": "./SVG/yellingSmiski_1.svg",
-        "statement": "Found: In the gap between things",
+        "statement": "Found: Cheering and yelling at others",
+        "alt": "A Smiski cheering with its mouth open.",
         "inGallery": true
     },
     {
         "name": "Pearl Smiski",
         "svg": "./SVG/pearl.svg",
-        "statement": "Found: In the gap between things",
+         "alt": "A Smiski wearing pearls.",
         "inGallery": false
     },
     {
