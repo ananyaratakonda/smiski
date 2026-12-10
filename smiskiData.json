@@ -1,0 +1,114 @@
+
+[
+    {
+        "name": "Stuck Smiski",
+        "svg": "./SVG/holdingplantSmiski.svg",
+        "statement": "Found: In the gap between things",
+        "inGallery": true
+    },
+    {
+        "name": "Triple Smiski",
+        "svg": "./SVG/tripleSmiski.svg",
+        "statement": "Found: In the gap between things",
+        "inGallery": true 
+    },
+    {
+        "name": "Reading Smiski",
+        "svg": "./SVG/readingSmiski.svg",
+        "statement": "Found: In the gap between things",
+        "inGallery": true
+    },
+    {
+        "name": "Teaching Smiski",
+        "svg": "./SVG/teachingSmiski.svg",
+        "statement": "Found: In the gap between things",
+        "inGallery": true
+    },
+    {
+        "name": "Upside Down Smiski",
+        "svg": "./SVG/upsidedownSmiski.svg",
+        "statement": "Found: In the gap between things",
+        "inGallery": true
+    },
+    {
+        "name": "Stuck Smiski",
+        "svg": "./SVG/stuckSmiski.svg",
+        "statement": "Found: In the gap between things",
+        "inGallery": true
+    },
+    {
+        "name": "Headphone Smiski",
+        "svg": "./SVG/headphoneSmiski.svg",
+        "statement": "Found: In the gap between things",
+        "inGallery": true
+    },
+    {
+        "name": "Sitting Smiski",
+        "svg": "./SVG/sittingSmiski.svg",
+        "statement": "Found: In the gap between things",
+        "inGallery": true
+    },
+    {
+        "name": "Yelling Smiski",
+        "svg": "./SVG/yellingSmiski_1.svg",
+        "statement": "Found: In the gap between things",
+        "inGallery": true
+    },
+    {
+        "name": "Pearl Smiski",
+        "svg": "./SVG/pearl.svg",
+        "statement": "Found: In the gap between things",
+        "inGallery": false
+    },
+    {
+        "name": "Right: Capsule 1",
+        "statement": "Strap Accessory 1",
+        "inGallery": false
+    }, 
+     {
+        "name": "Right: Capsule 2",
+        "statement": "Strap Accessory 2",
+        "inGallery": false
+    },
+    {
+        "name": "Left: Santa Claus Smiski",
+        "statement": "Christmas Special - Hanging figure",
+        "inGallery": false
+    },
+    {
+        "name": "Dancing Smiski",
+        "statement": "Cheer Smiski Collection",
+        "inGallery": false
+    }, 
+      {
+        "name": "Good Idea Smiski (broken)",
+        "statement": "Work Smiski Collection",
+        "inGallery": false
+    },
+    {
+        "name": "Daydreaming Smiski",
+        "statement": "Living Smiski Collection",
+        "inGallery": false
+    },
+    {
+        "name": "Sunbathing Smiski",
+        "statement": "Sunday Smiski Collection",
+        "inGallery": false
+    }, 
+     {
+        "name": "Sitting Smiski strap",
+        "statement": "Strap Accessory 1",
+        "inGallery": false
+    },
+    {
+        "name": "Bridge Smiski strap",
+        "statement": "Strap Accessory 3",
+        "inGallery": false
+    },
+    {
+        "name": "Watering Plant Smiski Magnet",
+        "statement": "Special Collection",
+        "inGallery": false 
+    }
+
+]

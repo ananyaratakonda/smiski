@@ -1,5 +1,6 @@
 
 @import url('https://fonts.googleapis.com/css2?family=Questrial&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Questrial&family=Short+Stack&display=swap');
 
 * {
     box-sizing: border-box;
@@ -11,8 +12,6 @@ html, body {
     width: 100%;
     font-family: "Questrial", sans-serif;
 }
-
-/* FIRST PAGE */
 
 .first {
     width: 100%;
@@ -63,7 +62,7 @@ html, body {
     justify-content: center;
     align-items: center;
     text-align: center;
-    padding: 60px;
+    padding: 70px;
 }
 
 .secondPage h1 {
@@ -77,11 +76,161 @@ html, body {
     color : #5e8725;
 }
 
+.dark-section {
+    min-height: 100vh;
+    background-color: #D2E37D;
+    color: black;
+    padding: 150px;
+    font-size: 30px;
+}
+
 .idk{
     width: 100%;
     min-height: 100vh;
     background-color: #d2e37d;
 }
+
+.smiski-gallery {
+    height: 100vh;
+    overflow: hidden;
+    position: relative;
+    /* background: #f5f0e8; */
+    background: #d2e37d;
+}
+
+
+
+.gallery-track {
+    display: flex;
+    align-items: center;
+    gap: 80px;
+    height: 100%;
+    width: max-content;
+    padding: 0 80px;
+}
+
+.gallery-item {
+    position: relative;
+    width: 400px;
+    height: 500px;
+    flex-shrink: 0;
+    background-color: white;
+    border: 2px solid black;
+    border-radius: 5px;
+    padding: 20px;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.gallery-item::before {
+    content: "";
+    position: absolute;
+    top: -25px;
+    left: 50%;
+    transform: translateX(-50%) rotate(-5deg);
+
+    width: 120px;
+    height: 50px;
+
+    background: rgba(255, 220, 170, 0.75);
+    z-index: 2;
+}
+
+.smiski-info {
+    text-align: center;
+    margin: 10px;
+    font-family: "Short Stack", cursive;
+     font-weight: 400;
+    font-style: normal;
+    font-size: 20px;
+}
+
+/* .gallery-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 20px;
+} */
+
+.gallery-item img {
+    width: 400px;
+    /* height: auto; */
+    height: 300px;
+    padding: 10px;
+    object-fit: contain;
+    display: block;
+    /* border: 2px solid black; */
+    /* border-radius: 5px; */
+}
+
+
+.zoom-section {
+  width: 100%;
+  height: 100vh;
+  position: relative;
+  overflow: hidden;
+}
+
+.image-wrapper {
+  width: 100%;
+  height: 100%;
+  position: relative;
+  overflow: hidden;
+  background-color: #c8c9cb;
+}
+
+.zoom-section .zoom-image {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  max-width: none;
+  display: block;
+  object-fit: contain;
+  object-position: center;
+  transform-origin: center center;
+}
+
+.smiski-info-card {
+    position: absolute;
+    z-index: 10;
+    top: 50%;
+    right: 40%;
+    transform: translateY(-50%);
+    width: 250px;
+    padding: 24px;
+    background: white;
+    color: black;
+    border-radius: 20px;
+    opacity: 0;
+    pointer-events: none;
+     font-family: "Short Stack", cursive;
+     font-weight: 400;
+    font-style: normal;
+    font-size: 15px;
+ 
+}
+
+
+.smiski-list p {
+    margin-bottom: 12px;
+}
+
+footer {
+    color: black;
+     background-color: #c8c9cb;
+    text-align: center;
+    padding: 40px;
+    font-family: "Short Stack", cursive;
+    font-weight: 400;
+    font-size: 14px;
+   
+}
+
 
 /* MOBILE */
 
@@ -107,5 +256,43 @@ html, body {
         flex-direction: column;
         gap: 30px;
     }
+
+    .gallery-item {
+    position: relative;
+    width: 300px;
+    height: 400px;
+    flex-shrink: 0;
+    background-color: white;
+    border: 2px solid black;
+    border-radius: 5px;
+    padding: 20px;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.smiski-info-card {
+    position: absolute;
+    z-index: 10;
+    top: 50%;
+    right: 40%;
+    transform: translateY(-50%);
+    width: 200px;
+    padding: 24px;
+    background: white;
+    color: black;
+    border-radius: 20px;
+    opacity: 0;
+    pointer-events: none;
+     font-family: "Short Stack", cursive;
+     font-weight: 400;
+    font-style: normal;
+    font-size: 10px;
+ 
+}
+
 
 }
