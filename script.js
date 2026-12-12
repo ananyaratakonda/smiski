@@ -2,8 +2,6 @@
 fetch('./smiskiData.json')
     .then(response => response.json())
     .then(smiskiData => {
-
-        // UPDATE HERO SMISKI
         const heroSmiski = document.getElementById("smiski");
 
         const pearl = smiskiData.find(
@@ -15,8 +13,6 @@ fetch('./smiskiData.json')
             heroSmiski.alt = pearl.alt || pearl.name;
         }
 
-
-        // BUILD GALLERY
         const gallery = document.getElementById('gallery-track');
 
         smiskiData
@@ -39,6 +35,8 @@ fetch('./smiskiData.json')
 
     })
     .catch(error => console.error('Error loading Smiski data:', error));
+
+
 
 
 
@@ -194,16 +192,18 @@ roomZoom.to(image, {
     duration: 3
 });
 
+// need to change the location maybe?? + duration here so it's not pale 
 roomZoom.to("#left-card", {
     opacity: 1,
-    duration: 1
+    duration: 5
 });
 roomZoom.to("#left-card", {
     opacity: 0,
-    duration: 5
+    duration: 1
 });
 
 
+// come back to make it responsive for mobile eh 
 roomZoom.to(image, {
     ...focusOn(0.49, 0.75),
     duration: 3
@@ -222,6 +222,8 @@ roomZoom.to("#desk-card", {
     opacity: 0,
     duration: 5
 });
+
+// more right for mobile later 
 roomZoom.to(image, {
     ...focusOn(0.60, 0.43),
     duration: 3
